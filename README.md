@@ -10,7 +10,7 @@ I take enterprises from AI strategy to governed AI agents in production. Over mo
 
 ### 📘 Books
 
-- **Data-Driven Customer Advantage**: *Unifying Data, GenAI, and AI Agents for Real-Time Personalization* (Apress, April 2027, available for pre-order). ISBN 979-8-8688-3436-3
+- **Unifying Customer Intelligence**: *Harnessing Real-Time Personalization, GenAI, and AI Agents to Drive Competitive Advantage* (Apress, 12 January 2027, available for pre-order). ISBN 979-8-8688-3436-3
 - **Your GenAI Starter Guide**: *30 Practical Use Cases to Unlock Business Potential* (with Sven-Erik Willrich, 2024)
 
 ### 🧭 What I work on
