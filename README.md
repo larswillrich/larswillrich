@@ -23,6 +23,7 @@ I take enterprises from AI strategy to governed AI agents in production. Over mo
 
 | Project | What it is |
 |---|---|
+| [groundtruth](https://github.com/larswillrich/groundtruth) | **GROUNDTRUTH**: an agentic PMO for enterprise programmes. Status is computed from Jira, budget data and meetings instead of being reported by hand. It catches "watermelon" projects (reported green, actually red), prepares decision proposals for steering committees, and renders one central ground truth to a web cockpit, PowerPoint, e-mail and Teams. One-line install as a Claude Code plugin or Codex skill |
 | [static-website-hoster](https://github.com/larswillrich/static-website-hoster) | **HostMyPage**: drop an HTML file or ZIP and get a shareable link, as a single self-hostable Docker container with Stripe payments |
 | [fewo-willrich](https://github.com/larswillrich/fewo-willrich) | Website for the [FeWo Willrich](https://fewo-willrich.de) holiday apartments in the Eifel: bilingual (DE/EN) static site with price calculator, served by nginx in Docker |
 
